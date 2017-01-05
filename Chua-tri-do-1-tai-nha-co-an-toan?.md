@@ -1,6 +1,6 @@
 Trĩ nội là một căn bệnh không còn xa lạ với tất cả mọi người bởi hiện nay, đây chính là căn bệnh phổ biến tại nước ta và các nước lân cận. Những người mắc buộc phải căn bệnh này khi **[http://phongkhamdakhoanguyentrai.vn/di-nang-ra-mau-tuoi-la-benh-gi.html](http://phongkhamdakhoanguyentrai.vn/di-nang-ra-mau-tuoi-la-benh-gi.html)** ở thời đoạn đầu sẽ hay chữa bệnh ở nhà bởi thông sẽ người bệnh hay e ngại bởi căn bệnh nằm ở nơi nhạy cảm. Vậy thì chữa trị trĩ nội độ 1 tại nhà được không?
 
-[CENTER][IMG]http://phongkhamdakhoanguyentrai.vn/upload/hinhanh/benh-tri/thuc-pham-giau-chat-xo.jpg[/IMG][/CENTER]
+![](http://phongkhamdakhoanguyentrai.vn/upload/hinhanh/benh-tri/thuc-pham-giau-chat-xo.jpg)
 
 Lúc vừa mắc phải bệnh trĩ, bản thân người bệnh có khả năng không phát hiện bởi những triệu chứng bệnh rất mơ hồ, người bệnh chỉ thường nhận nhìn thấy căn bệnh thông qua những dấu hiệu như đại tiện ra máu, thấy máu dính trên phân hoặc giấy vệ sinh cũng như do những dấu hiệu của bệnh không rõ ràng, người bệnh có khả năng không điều trị bệnh cho đến khi bệnh chuyển biến sang độ 2, bản thân người bệnh mới tức tối trị bệnh .
 
